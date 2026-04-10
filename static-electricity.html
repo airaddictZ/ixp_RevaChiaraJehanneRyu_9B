@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="design.css">
+    <title>Static Electricity</title>
+</head>
+<body>
+     <nav>
+        <ul>
+             <li>
+            <a href="index.html">Home</a>
+            </li>
+            <li>
+            <a href="force.html">Force</a>
+            </li>
+            <li>
+            <a href="atoms.html">Atoms</a>
+            </li>
+            <li>
+            <a>Static Electricity</a>
+            </li>
+            <li>
+            <a href="magnetism.html">Magnetism</a>
+            </li>
+        <ul>    
+    </nav>
+
+    <div class="division">
+        <h1>Static Electricity (G9-Semester 1 Material)</h1>
+        <h2>Charge</h2>
+        <p>Charge is a physical property of subatomic particles like protons, electrons, and neutrons (find out more in the <a href="atoms.html">Atoms</a> page). </p>
+        <ol>
+            <li>Protons have a positive charge (+1.6 * 10^19 C)</li>
+            <li>Electrons have a negative charge (-1.6 * 10^19 C)</li>
+            <li>Neutrons have no charge</li>
+            <ol>
+                <li>When an object has an equal amount of opposite charges, they have a net charge of 0 (‘net’ charge means sum of all charges in an object)</li>
+            </ol>
+        </ol>
+        <p>The SI unit of charge is Coulomb (C)</p>
+
+        <h2>Electrostatic Force</h2>
+        <p>Electrostatic force is the force acting upon two charges interacting with each other. When brought close to each other, like charges repel while opposite charges attract. The force is inversely proportional to the distance between two charges and directly proportional to the magnitude (strength) of the charge .To find the amount of force, we can use the formula of Coulomb’s Law:</p>
+        <img src="coulomb's_law" alt="Coulomb's law">
+        <p>F is force, q is the magnitude of the charges, r is the distance between the charges, and k is Coulomb’s constant (9 * 10^9 Nm^2/C^2)</p>
+    </div>
+
+    <div class="division">
+        <h3>Lets Calculate Force with Coulomb's Law!</h3>
+        <img src="coulomb's_law2.png" alt="two charges" width="5px">
+        <inline>
+            <p>Magnitude of First Charge (q1) = </p>
+            <input type="text" id="magnitude1"><p>Coulomb(s)</p>
+        </inline>
+            <p>Magnitude of Second Charge (q2) = </p>
+            <input type="text" id="magnitude2"><p>Coulomb(s)</p>
+            <p>Distance Between Charges (r) = </p>
+            <input type="text" id="distance"><p>meter(s)</p>
+
+        <script>
+            function force() {
+                let q1 = parseFloat(document.getElementById("magnitude1").value);
+                let q2 = parseFloat(document.getElementById("magnitude2").value);
+                let r = parseFloat(document.getElementById("distance").value);
+                let F = (9000000000 * q1 * q2) / (r * r);
+
+                document.getElementById("force?").textContent = "The electrostatic force between the two charges is " + F + "N";
+            }
+        </script>
+
+        <button onclick="force()">How much force?</button>
+        <p id="force?">?</p>
+    </div>
+
+    <div class="division">
+        <h2>Polarization</h2>
+        <p>Polarization is the process of separating the two types of charges in an object into two sides. This can happen by using a charged object to attract one type of charge towards it and repel the other type of charge away.</p>
+        <h3>Conductors & Insulators</h3>
+        <ol>
+            <li>An object that is a conductor is made of a material that lets its charged particles move around freely, making polarization easy.</li>
+            <li>An object that is an insulator is made of a material that restricts the movement of its charged particles, making polarization harder.</li>
+        </ol>
+    </div>
+
+    <div class="division">
+        <h2>Charging Methods</h2>
+        <p>An object is charged when there is more of one type of charge than the other. An object is able to gain and transfer charges so that it can have more of one type of charge. This is called charging, and the methods are listed below:</p>
+        <ol>
+            <li><strong>Conduction:</strong>Conduction is the method of charging by being in contact with another object. When a charged object touches a neutral object, the excess charge gets transferred to the neutral object to try and stay balanced. (Note: Keep in mind that protons cannot move, so when a positively charged object touches a neutral one, it is actually the electrons in the neutral object moving towards the excess protons in the positively charged object, making the neutral object left with excess protons and positive charge as well.)</li>
+            <li><strong>Induction:</strong>Induction is a charging method that doesn’t involve contact. It involves an object getting polarised and splitting its two types of charges into different sides, then providing a connection between the object and the ground/earth. The charge that is getting repelled flows through the connection to the ground, while the other type of charge stays in the object. Then, the connection is severed, the polarisation stops, and the object is left with only one type of charge.</li>
+            <li><strong>Triboelectric charging (rubbing/friction):</strong>Triboelectric charging involves rubbing two different objects against each other. Different objects may have different electron affinities, which is how much they like electrons and want to take them. So, when the objects are rubbed, the object with higher electron affinity takes electrons from the other object with lower electron affinity and becomes negatively charged. The other object is left only with its protons, making it positively charged.</li>
+        </ol>
+        <h3>Discharging Method: Earthing/Grounding</h3>
+        <p>Earthing/grounding is when a charged object is connected to the ground so that the excess charge can flow to the ground to create balance in the object’s charges.</p>
+    </div>
+
+    <div class="division">
+        <h2>Electric Fields</h2>
+        <p>Electric fields are areas around a charged particle where other particles will feel a force. They are usually represented by field lines (arrows).</p>
+        <h3>Properties of electric field lines:</h3>
+        <ol>
+            <li>Denser electric field lines means a stronger electric field and a stronger force exerted on a particle in the electric field.</li>
+            <li>Positive charges will have their electric field lines point away from them, while negative charges will have their electric field lines point towards them. (This is also the direction of the force exerted on a positive charge if they were in the electric fields (because like charges repel, and opposite charges attract)).</li>
+            <li>Field lines don’t intersect or overlap.</li>
+        </ol>
+    </div>
+
+</body>
+</html>
